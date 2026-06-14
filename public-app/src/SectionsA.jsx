@@ -31,6 +31,14 @@ export function Hero({ go }) {
             <button className="btn btn-ghost" onClick={() => go('blog')}>
               <Icon.file size={16} /> Read My Writing
             </button>
+            <a
+              href="https://rjywlwxobvntyggacmeo.supabase.co/storage/v1/object/public/multimedia/Arshpreet_Bhatia_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-ghost"
+            >
+              <Icon.download size={16} /> Resume
+            </a>
           </div>
           <div className="hero-stats">
             {p.stats.map((s, i) => <Stat key={i} value={s.value} label={s.label} />)}
